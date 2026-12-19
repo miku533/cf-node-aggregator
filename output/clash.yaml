@@ -156,7 +156,7 @@ proxies:
     network: tcp
   - name: 🇩🇪[www.v2nodes.com] vless-DE-1...
     type: vless
-    server: 64.204.147.241
+    server: 151.242.31.187
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     tls: true
@@ -164,17 +164,18 @@ proxies:
     flow: xtls-rprx-vision
   - name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
     type: vless
+    server: 64.204.147.241
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    network: tcp
+    flow: xtls-rprx-vision
+  - name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+    type: vless
     server: london1.herfeishoo20.com
     port: 443
     uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
     tls: false
-    network: tcp
-  - name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-    type: vless
-    server: static.237.152.62.46.clients.your-server.de
-    port: 8009
-    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-    tls: true
     network: tcp
   - name: 🏳[www.v2nodes.com] vless-
     type: vless
@@ -223,14 +224,6 @@ proxies:
     tls: true
     network: tcp
     flow: xtls-rprx-vision
-  - name: 🇬🇷[www.v2nodes.com] vless-GR-1...
-    type: vless
-    server: 85.90.197.220
-    port: 443
-    uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-    tls: true
-    network: tcp
-    flow: xtls-rprx-vision
   - name: 🇮🇳[www.v2nodes.com] vless-IN-1...
     type: vless
     server: 13.140.56.100
@@ -244,9 +237,9 @@ proxies:
         Host: 13.140.56.100
   - name: 🇮🇹[www.v2nodes.com] vless-IT-1...
     type: vless
-    server: 202.50.253.106
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: 82.118.16.187
+    port: 443
+    uuid: dc2259c4-388e-4285-ba18-df619b6672b6
     tls: true
     network: tcp
     flow: xtls-rprx-vision
@@ -288,15 +281,12 @@ proxies:
     network: tcp
   - name: 🇸🇪[www.v2nodes.com] vless-SE-1...
     type: vless
-    server: 104.21.84.217
+    server: 150.241.87.52
     port: 443
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+    uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
     tls: true
-    network: ws
-    ws-opts:
-      path: /wsfp=chrome
-      headers:
-        Host: ws.holograms.media
+    network: tcp
+    flow: xtls-rprx-vision
   - name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
     type: vless
     server: 109.66.98.59
@@ -312,13 +302,6 @@ proxies:
     uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
     tls: true
     network: grpc
-  - name: 🇳🇱[www.v2nodes.com] vless-NL
-    type: vless
-    server: 13.141.51.162
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    tls: true
-    network: tcp
   - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
     type: vless
     server: 104.26.14.111
@@ -361,20 +344,6 @@ proxies:
     port: 2053
     password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
     sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-    skip-cert-verify: true
-  - name: 🇭🇰[www.v2nodes.com] trojan-HK-...
-    type: trojan
-    server: f01.fzvip1.com
-    port: 27120
-    password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-    sni: www.biliimg.com
-    skip-cert-verify: true
-  - name: 🇰🇷[www.v2nodes.com] trojan-KR-...
-    type: trojan
-    server: f01.fzvip1.com
-    port: 27190
-    password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-    sni: www.biliimg.com
     skip-cert-verify: true
   - name: 🇲🇾[www.v2nodes.com] trojan-MY-...
     type: trojan
@@ -970,29 +939,76 @@ proxies:
     tls: true
     network: tcp
     flow: xtls-rprx-vision
-  - name: 新西兰+V2CROSS.COM
-    type: ss
-    server: 202.50.253.54
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: 罗马尼亚+V2CROSS.COM
-    type: vless
-    server: 176.126.194.25
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: false
+  - name: 日本+东京都Amazon数据中心
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+  - name: 丹麦 V2CROSS.COM
+    type: vmess
+    server: 158.173.140.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
     network: tcp
-    flow: xtls-rprx-vision
-  - name: 伊朗+V2CROSS.COM
-    type: vless
-    server: 151.242.31.187
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: false
-    network: tcp
-    flow: xtls-rprx-vision
   - name: 乌克兰 V2CROSS.COM
+    type: vmess
+    server: 178.93.212.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 美国+CloudFlare节点
+    type: vless
+    server: 104.18.39.50
+    port: 2096
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    tls: true
+    network: ws
+    ws-opts:
+      path: /channel/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      headers:
+        Host: hhh-73a.pages.dev
+  - name: 乌克兰 V2CROSS.COM [1]
+    type: vmess
+    server: 178.93.212.98
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+  - name: 美国+V2CROSS.COM
+    type: vless
+    server: 173.232.182.178
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: false
+    network: tcp
+    flow: xtls-rprx-vision
+  - name: 美国+Xerox
+    type: vless
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    tls: false
+    network: tcp
+  - name: 乌克兰 V2CROSS.COM [2]
+    type: vmess
+    server: 178.93.212.159
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: raw
+  - name: 乌克兰 V2CROSS.COM [3]
     type: vmess
     server: 178.93.212.51
     port: 11371
@@ -1001,53 +1017,10 @@ proxies:
     cipher: auto
     tls: true
     network: raw
-  - name: 乌克兰 V2CROSS.COM [1]
-    type: vmess
-    server: 178.93.212.71
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 乌克兰 V2CROSS.COM [2]
-    type: vmess
-    server: 178.93.212.195
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 乌克兰 V2CROSS.COM [3]
-    type: vmess
-    server: 188.191.111.46
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 日本+东京Amazon数据中心
-    type: trojan
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    sni: hk.catxstar.com
-    skip-cert-verify: false
   - name: 乌克兰 V2CROSS.COM [4]
     type: vmess
-    server: 178.93.212.150
+    server: 178.93.212.105
     port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: raw
-  - name: 乌克兰 V2CROSS.COM [5]
-    type: vmess
-    server: 178.93.212.80
-    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
@@ -1085,7 +1058,6 @@ proxy-groups:
       - 🇬🇧[www.v2nodes.com] vless-GB-1...
       - '🏳[www.v2nodes.com] vless- #2'
       - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-      - 🇬🇷[www.v2nodes.com] vless-GR-1...
       - 🇮🇳[www.v2nodes.com] vless-IN-1...
       - 🇮🇹[www.v2nodes.com] vless-IT-1...
       - 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -1095,14 +1067,11 @@ proxy-groups:
       - 🇸🇪[www.v2nodes.com] vless-SE-1...
       - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
       - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-      - 🇳🇱[www.v2nodes.com] vless-NL
       - '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
       - 🇹🇭[www.v2nodes.com] vless-TH-1...
       - 🇻🇳[www.v2nodes.com] vless-VN-1...
       - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
       - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-      - 🇭🇰[www.v2nodes.com] trojan-HK-...
-      - 🇰🇷[www.v2nodes.com] trojan-KR-...
       - 🇲🇾[www.v2nodes.com] trojan-MY-...
       - 日本3|@ripaojiedian
       - 美国1|@ripaojiedian
@@ -1171,16 +1140,16 @@ proxy-groups:
       - 🇺🇸 美国 | USA 23
       - '🇺🇸 美国 | USA #24'
       - '🇿🇦 南非 | ZAF #1'
-      - 新西兰+V2CROSS.COM
-      - 罗马尼亚+V2CROSS.COM
-      - 伊朗+V2CROSS.COM
+      - 日本+东京都Amazon数据中心
+      - 丹麦 V2CROSS.COM
       - 乌克兰 V2CROSS.COM
+      - 美国+CloudFlare节点
       - 乌克兰 V2CROSS.COM [1]
+      - 美国+V2CROSS.COM
+      - 美国+Xerox
       - 乌克兰 V2CROSS.COM [2]
       - 乌克兰 V2CROSS.COM [3]
-      - 日本+东京Amazon数据中心
       - 乌克兰 V2CROSS.COM [4]
-      - 乌克兰 V2CROSS.COM [5]
   - name: ♻️ 自动选择
     type: url-test
     proxies:
@@ -1209,7 +1178,6 @@ proxy-groups:
       - 🇬🇧[www.v2nodes.com] vless-GB-1...
       - '🏳[www.v2nodes.com] vless- #2'
       - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-      - 🇬🇷[www.v2nodes.com] vless-GR-1...
       - 🇮🇳[www.v2nodes.com] vless-IN-1...
       - 🇮🇹[www.v2nodes.com] vless-IT-1...
       - 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -1219,14 +1187,11 @@ proxy-groups:
       - 🇸🇪[www.v2nodes.com] vless-SE-1...
       - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
       - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-      - 🇳🇱[www.v2nodes.com] vless-NL
       - '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
       - 🇹🇭[www.v2nodes.com] vless-TH-1...
       - 🇻🇳[www.v2nodes.com] vless-VN-1...
       - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
       - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-      - 🇭🇰[www.v2nodes.com] trojan-HK-...
-      - 🇰🇷[www.v2nodes.com] trojan-KR-...
       - 🇲🇾[www.v2nodes.com] trojan-MY-...
       - 日本3|@ripaojiedian
       - 美国1|@ripaojiedian
@@ -1295,16 +1260,16 @@ proxy-groups:
       - 🇺🇸 美国 | USA 23
       - '🇺🇸 美国 | USA #24'
       - '🇿🇦 南非 | ZAF #1'
-      - 新西兰+V2CROSS.COM
-      - 罗马尼亚+V2CROSS.COM
-      - 伊朗+V2CROSS.COM
+      - 日本+东京都Amazon数据中心
+      - 丹麦 V2CROSS.COM
       - 乌克兰 V2CROSS.COM
+      - 美国+CloudFlare节点
       - 乌克兰 V2CROSS.COM [1]
+      - 美国+V2CROSS.COM
+      - 美国+Xerox
       - 乌克兰 V2CROSS.COM [2]
       - 乌克兰 V2CROSS.COM [3]
-      - 日本+东京Amazon数据中心
       - 乌克兰 V2CROSS.COM [4]
-      - 乌克兰 V2CROSS.COM [5]
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: 🔰 故障转移
@@ -1335,7 +1300,6 @@ proxy-groups:
       - 🇬🇧[www.v2nodes.com] vless-GB-1...
       - '🏳[www.v2nodes.com] vless- #2'
       - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-      - 🇬🇷[www.v2nodes.com] vless-GR-1...
       - 🇮🇳[www.v2nodes.com] vless-IN-1...
       - 🇮🇹[www.v2nodes.com] vless-IT-1...
       - 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -1345,14 +1309,11 @@ proxy-groups:
       - 🇸🇪[www.v2nodes.com] vless-SE-1...
       - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
       - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-      - 🇳🇱[www.v2nodes.com] vless-NL
       - '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
       - 🇹🇭[www.v2nodes.com] vless-TH-1...
       - 🇻🇳[www.v2nodes.com] vless-VN-1...
       - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
       - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-      - 🇭🇰[www.v2nodes.com] trojan-HK-...
-      - 🇰🇷[www.v2nodes.com] trojan-KR-...
       - 🇲🇾[www.v2nodes.com] trojan-MY-...
       - 日本3|@ripaojiedian
       - 美国1|@ripaojiedian
@@ -1421,16 +1382,16 @@ proxy-groups:
       - 🇺🇸 美国 | USA 23
       - '🇺🇸 美国 | USA #24'
       - '🇿🇦 南非 | ZAF #1'
-      - 新西兰+V2CROSS.COM
-      - 罗马尼亚+V2CROSS.COM
-      - 伊朗+V2CROSS.COM
+      - 日本+东京都Amazon数据中心
+      - 丹麦 V2CROSS.COM
       - 乌克兰 V2CROSS.COM
+      - 美国+CloudFlare节点
       - 乌克兰 V2CROSS.COM [1]
+      - 美国+V2CROSS.COM
+      - 美国+Xerox
       - 乌克兰 V2CROSS.COM [2]
       - 乌克兰 V2CROSS.COM [3]
-      - 日本+东京Amazon数据中心
       - 乌克兰 V2CROSS.COM [4]
-      - 乌克兰 V2CROSS.COM [5]
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: 🎯 全球直连
