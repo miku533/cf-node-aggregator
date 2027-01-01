@@ -638,6 +638,151 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
+  - name: 🇵🇱PL_2|2.4MB/s
+    type: vless
+    server: 177.202.71.170
+    port: 443
+    uuid: 06285b43-b428-4512-9e49-715154406d4a
+    tls: true
+    network: tcp
+    flow: xtls-rprx-vision-udp443
+  - name: 🇩🇪DE_1|2.5MB/s
+    type: vless
+    server: 90.98.13.151
+    port: 443
+    uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_3|1.7MB/s
+    type: vless
+    server: 82.24.145.119
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    tls: true
+    network: grpc
+  - name: 🇪🇪EE_1|1.9MB/s
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    tls: true
+    network: tcp
+  - name: 🇬🇧GB_1|2.1MB/s
+    type: vless
+    server: uk.soonteam.online
+    port: 443
+    uuid: 84bee45a-6ccc-446b-8bf1-65cbc04bbe77
+    tls: true
+    network: tcp
+  - name: 🇷🇺RU_1|1.0MB/s
+    type: vless
+    server: 185.126.66.103
+    port: 8444
+    uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_39|2.4MB/s
+    type: vless
+    server: 68.67.199.70
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    network: tcp
+    flow: xtls-rprx-vision-udp443
+  - name: 🇺🇸US_41|1.8MB/s
+    type: vmess
+    server: 31.56.102.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: '🇩🇪 德国 | DEU #2'
+    type: vless
+    server: static5.cnavippanel.com
+    port: 6655
+    uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_44|3.2MB/s
+    type: vless
+    server: 2.27.197.1
+    port: 443
+    uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+    tls: true
+    network: tcp
+  - name: 🇺🇸US_45|2.0MB/s
+    type: vless
+    server: minimize-evenness.cdn-content.com
+    port: 443
+    uuid: a97b4f58-0d47-416f-9ecd-dfdf20f31bf7
+    tls: true
+    network: ws
+    ws-opts:
+      path: /wsfp=chrome
+      headers:
+        Host: minimize-evenness.cdn-content.com
+  - name: 🇺🇸US_46|1.8MB/s
+    type: vless
+    server: piracy-android.video-streams.org
+    port: 443
+    uuid: 1d6659c2-65d4-4e8c-8632-59c6ed5d0e1d
+    tls: true
+    network: ws
+    ws-opts:
+      path: /wsfp=chrome
+      headers:
+        Host: piracy-android.video-streams.org
+  - name: 🇺🇸US_48|1.2MB/s
+    type: vless
+    server: 146.75.41.242
+    port: 443
+    uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
+    tls: true
+    network: ws
+    ws-opts:
+      path: /wsfp=ios
+      headers:
+        Host: piracy-android.video-streams.org
+  - name: 🇫🇮FI_1|3.1MB/s
+    type: vless
+    server: fi-343-0jyo.tunel-to-russia.site
+    port: 8444
+    uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
+    tls: true
+    network: tcp
+  - name: 🇩🇪DE_4|1.7MB/s
+    type: vless
+    server: 87.86.210.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    network: tcp
+    flow: xtls-rprx-vision-udp443
+  - name: 🇨🇭CH_1|2.6MB/s
+    type: vless
+    server: 178.83.209.88
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    network: tcp
+    flow: xtls-rprx-vision-udp443
+  - name: 🇨🇭CH_2|2.8MB/s
+    type: vless
+    server: 178.94.213.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    network: tcp
+    flow: xtls-rprx-vision-udp443
+  - name: 🇸🇪SE_1|1.4MB/s
+    type: vless
+    server: 198.202.24.70
+    port: 443
+    uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
+    tls: true
+    network: tcp
   - name: '🇧🇷 巴西 | BRA #1'
     type: vless
     server: 18.239.83.168
@@ -696,13 +841,6 @@ proxies:
     server: 18.239.83.102
     port: 443
     uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-    tls: true
-    network: tcp
-  - name: '🇩🇪 德国 | DEU #2'
-    type: vless
-    server: static5.cnavippanel.com
-    port: 6655
-    uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
     tls: true
     network: tcp
   - name: '🇩🇪 德国 | DEU #3'
@@ -997,20 +1135,19 @@ proxies:
       path: /vmess-argo
       headers:
         Host: rn.cc1209.sryze.cc
-  - name: 伊朗 V2CROSS.COM
-    type: vmess
-    server: 31.56.102.33
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-  - name: 巴西+V2CROSS.COM
+  - name: 法国+国际航空电讯集团公司(SITA)
     type: vless
-    server: 179.254.174.154
-    port: 9471
-    uuid: e619af60-043e-4636-878e-0add35e36791
+    server: 57.128.159.177
+    port: 443
+    uuid: 0574bf4a-8d71-4eb0-898c-e0505d2bcd06
+    tls: false
+    network: tcp
+    flow: xtls-rprx-vision
+  - name: 西班牙+V2CROSS.COM
+    type: vless
+    server: 62.83.199.138
+    port: 443
+    uuid: 8add9237-2e97-4c64-9939-7603350940e5
     tls: false
     network: xhttp
   - name: 法国+OVH
@@ -1020,6 +1157,31 @@ proxies:
     uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
     tls: true
     network: xhttp
+  - name: 美国 布莱德利大学
+    type: vmess
+    server: 136.176.68.252
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+  - name: 美国+华盛顿Cogent通信公司
+    type: vless
+    server: 38.91.100.217
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: false
+    network: tcp
+    flow: xtls-rprx-vision
+  - name: 伊朗+V2CROSS.COM
+    type: vless
+    server: 176.12.79.55
+    port: 443
+    uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+    tls: false
+    network: tcp
+    flow: xtls-rprx-vision
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -1096,6 +1258,24 @@ proxy-groups:
       - 韩国|@ripaojiedian
       - 台湾|@ripaojiedian
       - 美国5|@ripaojiedian
+      - 🇵🇱PL_2|2.4MB/s
+      - 🇩🇪DE_1|2.5MB/s
+      - 🇺🇸US_3|1.7MB/s
+      - 🇪🇪EE_1|1.9MB/s
+      - 🇬🇧GB_1|2.1MB/s
+      - 🇷🇺RU_1|1.0MB/s
+      - 🇺🇸US_39|2.4MB/s
+      - 🇺🇸US_41|1.8MB/s
+      - '🇩🇪 德国 | DEU #2'
+      - 🇺🇸US_44|3.2MB/s
+      - 🇺🇸US_45|2.0MB/s
+      - 🇺🇸US_46|1.8MB/s
+      - 🇺🇸US_48|1.2MB/s
+      - 🇫🇮FI_1|3.1MB/s
+      - 🇩🇪DE_4|1.7MB/s
+      - 🇨🇭CH_1|2.6MB/s
+      - 🇨🇭CH_2|2.8MB/s
+      - 🇸🇪SE_1|1.4MB/s
       - '🇧🇷 巴西 | BRA #1'
       - '🇧🇷 巴西 | BRA #2'
       - '🇧🇷 巴西 | BRA #3'
@@ -1104,7 +1284,6 @@ proxy-groups:
       - '🇧🇷 巴西 | BRA #7'
       - '🇧🇷 巴西 | BRA #8'
       - '🇧🇷 巴西 | BRA #10'
-      - '🇩🇪 德国 | DEU #2'
       - '🇩🇪 德国 | DEU #3'
       - '🇩🇪 德国 | DEU #5'
       - 🇪🇸 西班牙 | ESP
@@ -1138,9 +1317,12 @@ proxy-groups:
       - '🇺🇸 美国 | USA #11'
       - '🇺🇸 美国 | USA #13'
       - '🇺🇸 美国 | USA #14'
-      - 伊朗 V2CROSS.COM
-      - 巴西+V2CROSS.COM
+      - 法国+国际航空电讯集团公司(SITA)
+      - 西班牙+V2CROSS.COM
       - 法国+OVH
+      - 美国 布莱德利大学
+      - 美国+华盛顿Cogent通信公司
+      - 伊朗+V2CROSS.COM
   - name: ♻️ 自动选择
     type: url-test
     proxies:
@@ -1213,6 +1395,24 @@ proxy-groups:
       - 韩国|@ripaojiedian
       - 台湾|@ripaojiedian
       - 美国5|@ripaojiedian
+      - 🇵🇱PL_2|2.4MB/s
+      - 🇩🇪DE_1|2.5MB/s
+      - 🇺🇸US_3|1.7MB/s
+      - 🇪🇪EE_1|1.9MB/s
+      - 🇬🇧GB_1|2.1MB/s
+      - 🇷🇺RU_1|1.0MB/s
+      - 🇺🇸US_39|2.4MB/s
+      - 🇺🇸US_41|1.8MB/s
+      - '🇩🇪 德国 | DEU #2'
+      - 🇺🇸US_44|3.2MB/s
+      - 🇺🇸US_45|2.0MB/s
+      - 🇺🇸US_46|1.8MB/s
+      - 🇺🇸US_48|1.2MB/s
+      - 🇫🇮FI_1|3.1MB/s
+      - 🇩🇪DE_4|1.7MB/s
+      - 🇨🇭CH_1|2.6MB/s
+      - 🇨🇭CH_2|2.8MB/s
+      - 🇸🇪SE_1|1.4MB/s
       - '🇧🇷 巴西 | BRA #1'
       - '🇧🇷 巴西 | BRA #2'
       - '🇧🇷 巴西 | BRA #3'
@@ -1221,7 +1421,6 @@ proxy-groups:
       - '🇧🇷 巴西 | BRA #7'
       - '🇧🇷 巴西 | BRA #8'
       - '🇧🇷 巴西 | BRA #10'
-      - '🇩🇪 德国 | DEU #2'
       - '🇩🇪 德国 | DEU #3'
       - '🇩🇪 德国 | DEU #5'
       - 🇪🇸 西班牙 | ESP
@@ -1255,9 +1454,12 @@ proxy-groups:
       - '🇺🇸 美国 | USA #11'
       - '🇺🇸 美国 | USA #13'
       - '🇺🇸 美国 | USA #14'
-      - 伊朗 V2CROSS.COM
-      - 巴西+V2CROSS.COM
+      - 法国+国际航空电讯集团公司(SITA)
+      - 西班牙+V2CROSS.COM
       - 法国+OVH
+      - 美国 布莱德利大学
+      - 美国+华盛顿Cogent通信公司
+      - 伊朗+V2CROSS.COM
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: 🔰 故障转移
@@ -1332,6 +1534,24 @@ proxy-groups:
       - 韩国|@ripaojiedian
       - 台湾|@ripaojiedian
       - 美国5|@ripaojiedian
+      - 🇵🇱PL_2|2.4MB/s
+      - 🇩🇪DE_1|2.5MB/s
+      - 🇺🇸US_3|1.7MB/s
+      - 🇪🇪EE_1|1.9MB/s
+      - 🇬🇧GB_1|2.1MB/s
+      - 🇷🇺RU_1|1.0MB/s
+      - 🇺🇸US_39|2.4MB/s
+      - 🇺🇸US_41|1.8MB/s
+      - '🇩🇪 德国 | DEU #2'
+      - 🇺🇸US_44|3.2MB/s
+      - 🇺🇸US_45|2.0MB/s
+      - 🇺🇸US_46|1.8MB/s
+      - 🇺🇸US_48|1.2MB/s
+      - 🇫🇮FI_1|3.1MB/s
+      - 🇩🇪DE_4|1.7MB/s
+      - 🇨🇭CH_1|2.6MB/s
+      - 🇨🇭CH_2|2.8MB/s
+      - 🇸🇪SE_1|1.4MB/s
       - '🇧🇷 巴西 | BRA #1'
       - '🇧🇷 巴西 | BRA #2'
       - '🇧🇷 巴西 | BRA #3'
@@ -1340,7 +1560,6 @@ proxy-groups:
       - '🇧🇷 巴西 | BRA #7'
       - '🇧🇷 巴西 | BRA #8'
       - '🇧🇷 巴西 | BRA #10'
-      - '🇩🇪 德国 | DEU #2'
       - '🇩🇪 德国 | DEU #3'
       - '🇩🇪 德国 | DEU #5'
       - 🇪🇸 西班牙 | ESP
@@ -1374,9 +1593,12 @@ proxy-groups:
       - '🇺🇸 美国 | USA #11'
       - '🇺🇸 美国 | USA #13'
       - '🇺🇸 美国 | USA #14'
-      - 伊朗 V2CROSS.COM
-      - 巴西+V2CROSS.COM
+      - 法国+国际航空电讯集团公司(SITA)
+      - 西班牙+V2CROSS.COM
       - 法国+OVH
+      - 美国 布莱德利大学
+      - 美国+华盛顿Cogent通信公司
+      - 伊朗+V2CROSS.COM
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: 🎯 全球直连
